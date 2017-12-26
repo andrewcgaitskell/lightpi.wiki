@@ -1,0 +1,32 @@
+Bluetooth was working out of the box after the raspian light was installed.
+
+I did have the Bluetooth Dongle plugged in during the install
+
+## running the following confirmed it was running
+
+sudo service bluetooth status
+
+## running the following read the BLE devices
+
+sudo hcitool lescan
+
+## Using Native Bluetooth Controller
+
+sudo bluetoothctl
+
+scan on
+
+
+Controller 5C:F3:70:60:D3:EE lightpi [default]
+
+Device 98:4F:EE:0D:16:59 ButtonLE
+
+pair 98:4F:EE:0D:16:59
+
+https://core-electronics.com.au/tutorials/using-usb-and-bluetooth-controllers-with-python.html
+
+sudo apt-get install python-dev
+
+sudo apt-get install python-pip
+
+sudo pip install evdev
