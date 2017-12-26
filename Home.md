@@ -35,3 +35,7 @@ sudo pip install evdev
 
 sudo apt-get install python-pip libglib2.0-dev
 sudo pip install bluepy
+
+## must run from this directory
+
+/usr/local/lib/python2.7/dist-packages/bluepy
