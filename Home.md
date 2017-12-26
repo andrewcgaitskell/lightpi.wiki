@@ -30,3 +30,8 @@ sudo apt-get install python-dev
 sudo apt-get install python-pip
 
 sudo pip install evdev
+
+## maybe using bluepy is my only option!
+
+sudo apt-get install python-pip libglib2.0-dev
+sudo pip install bluepy
