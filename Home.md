@@ -43,3 +43,4 @@ sudo pip install bluepy
 # Installing Postgres to Store RSSI Readings and Sensor Readings
 
 sudo apt install postgresql libpq-dev postgresql-client  postgresql-client-common -y
+sudo apt install postgis
