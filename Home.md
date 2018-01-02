@@ -39,3 +39,7 @@ sudo pip install bluepy
 ## must run from this directory
 
 /usr/local/lib/python2.7/dist-packages/bluepy
+
+# Installing Postgres to Store RSSI Readings and Sensor Readings
+
+sudo apt install postgresql libpq-dev postgresql-client  postgresql-client-common -y
